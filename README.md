@@ -31,6 +31,9 @@ bin/magento cache:flush
 
 In production mode, also run `bin/magento setup:static-content:deploy`.
 
+The module installs **disabled**: it changes nothing on the storefront until you set
+**Stores › Configuration › Maxcode by eBusiness360.fr › Address Format › Enable** to Yes.
+
 Requirements: Magento Open Source or Adobe Commerce 2.4.x, PHP 8.2 or later, `maxcode/module-core`.
 Developed on Magento Open Source 2.4.8-p5 with PHP 8.3.
 

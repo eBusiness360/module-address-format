@@ -3,6 +3,17 @@
 Toutes les évolutions notables du module sont consignées ici.
 Format [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions [SemVer](https://semver.org/lang/fr/).
 
+## [1.2.0] - 2026-12-10 — Désactivé à l'installation
+
+### Modifié
+- « Activer le module » vaut désormais **Non** par défaut, comme tous les modules Maxcode : une
+  nouvelle installation ne change rien à la boutique tant que l'administrateur ne l'active pas.
+- **Mise à jour depuis 1.1.x** : si le réglage « Activer » n'a jamais été enregistré, le module se
+  coupe à la mise à jour. Avant de mettre à jour, enregistrez-le à Oui
+  (`bin/magento config:set maxcode_addressformat/general/enabled 1`) ou passez-le à Oui en BO
+  après coup. Pas de data patch automatique : le module n'a ni table ni patch antérieur qui
+  permettrait de reconnaître une installation existante.
+
 ## [1.1.1] - 2026-12-09 — Onglet Maxcode
 
 ### Modifié

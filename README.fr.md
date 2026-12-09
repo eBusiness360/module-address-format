@@ -31,6 +31,9 @@ bin/magento cache:flush
 
 En mode production, lancez aussi `bin/magento setup:static-content:deploy`.
 
+Le module s'installe **désactivé** : il ne change rien à la boutique tant que le réglage
+**Magasins › Configuration › Maxcode by eBusiness360.fr › Format des adresses › Activer** n'est pas à Oui.
+
 Prérequis : Magento Open Source ou Adobe Commerce 2.4.x, PHP 8.2 ou plus récent, `maxcode/module-core`.
 Développé sur Magento Open Source 2.4.8-p5 avec PHP 8.3.
 

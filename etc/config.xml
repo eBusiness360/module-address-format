@@ -11,7 +11,7 @@
     <default>
         <maxcode_addressformat>
             <general>
-                <enabled>1</enabled>
+                <enabled>0</enabled>
                 <!--
                     Ordre europeen continental : rue, puis code postal, puis ville, puis
                     region. Le coeur de Magento place la ville avant le code postal et
