@@ -25,6 +25,20 @@ region_id
 country_id
 telephone</field_order>
                 <postcode_before_city>1</postcode_before_city>
+                <!--
+                    Carnet d'adresses, formulaire « Modifier l'adresse » : la personne a
+                    gauche, l'adresse postale a droite, code postal avant la ville.
+                -->
+                <address_book_left>firstname
+lastname
+telephone
+vat_id</address_book_left>
+                <address_book_right>company
+street
+postcode
+city
+region
+country_id</address_book_right>
             </general>
         </maxcode_addressformat>
     </default>

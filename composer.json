@@ -1,13 +1,16 @@
 {
     "name": "maxcode/module-address-format",
-    "description": "EN: Orders the Magento 2 checkout address fields from the admin and renders read-only addresses in the local convention (postcode before city), without theme overrides. FR : Ordonne les champs d'adresse du tunnel de commande Magento 2 depuis l'administration et affiche les adresses en lecture seule selon la convention locale (code postal avant la ville), sans surcharge de thème.",
+    "description": "EN: Orders the Magento 2 address fields from the admin, in the checkout and in the customer address book form, and renders read-only addresses in the local convention (postcode before city), without theme overrides. FR : Ordonne les champs d'adresse de Magento 2 depuis l'administration, dans le tunnel de commande et dans le formulaire du carnet d'adresses, et affiche les adresses en lecture seule selon la convention locale (code postal avant la ville), sans surcharge de thème.",
     "type": "magento2-module",
     "license": "proprietary",
     "keywords": ["magento2", "maxcode", "address", "adresse", "checkout", "postcode", "field-order"],
     "require": {
         "php": "~8.2.0||~8.3.0||~8.4.0",
         "magento/framework": "^103.0",
-        "magento/module-checkout": "*"
+        "magento/module-checkout": "*",
+        "magento/module-customer": "*",
+        "magento/module-store": "*",
+        "maxcode/module-core": "^1.0.11"
     },
     "autoload": {
         "files": ["registration.php"],

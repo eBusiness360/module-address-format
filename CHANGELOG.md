@@ -3,6 +3,32 @@
 Toutes les évolutions notables du module sont consignées ici.
 Format [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions [SemVer](https://semver.org/lang/fr/).
 
+## [1.1.0] - 2026-12-09 — Carnet d'adresses
+
+### Ajouté
+- **Formulaire « Modifier l'adresse » du carnet d'adresses** (`customer/address/edit`, bloc
+  `customer_address_edit`) en deux colonnes ordonnées, posé par
+  `view/frontend/layout/customer_address_form.xml` seulement quand le module est activé pour la vue
+  magasin. Deux nouveaux réglages par vue magasin, un code par ligne :
+  `address_book_left` (par défaut `firstname`, `lastname`, `telephone`, `vat_id`) et
+  `address_book_right` (par défaut `company`, `street`, `postcode`, `city`, `region`, `country_id`).
+  Les champs cités nulle part finissent la colonne de droite, dans l'ordre du cœur.
+- Balisage du cœur 2.4.8 conservé champ par champ : identifiants, classes de validation, lignes de rue,
+  visibilité du n° de TVA, cases et messages « adresse par défaut », clé de formulaire, URL de succès
+  et d'échec, initialisation `directoryRegionUpdater` et `addressValidation` (reprises par Breeze).
+- **Point d'extension** : tout module ajoute un champ par un bloc enfant de `customer_address_edit` avec
+  les arguments `address_field_code` et `after_field` (constantes
+  `AddressBookLayout::ARG_FIELD_CODE` et `::ARG_AFTER_FIELD`). Sans `after_field` rendu, le bloc finit
+  la colonne de droite.
+- `ViewModel/AddressBookLayout` et 13 tests unitaires (ordre par défaut, codes inconnus, champs
+  manquants, champ ajouté après `vat_id`, `after_field` inconnu, ancres circulaires…).
+- README en anglais et en français (`README.md`, `README.fr.md`).
+
+### Modifié
+- `maxcode/module-core` (^1.0.11) est requis par composer et `Maxcode_Core` figure dans la `sequence`
+  du module, avec `Magento_Customer`.
+- Tunnel de commande : aucun changement de comportement ni de valeur par défaut.
+
 ## [1.0.0] - 2026-09-17 — Première version
 
 ### Ajouté

@@ -47,6 +47,24 @@
                     convention. Most of Europe writes <em>postcode city</em>.]]></comment>
                     <depends><field id="enabled">1</field></depends>
                 </field>
+
+                <field id="address_book_left" translate="label comment" type="textarea" sortOrder="40"
+                       canRestore="1" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Address book form: left column</label>
+                    <comment><![CDATA[Customer account, <em>Edit Address</em> form. One field code per
+                    line, in display order. Codes: <em>firstname</em> or <em>lastname</em> (the whole
+                    name block), <em>company, telephone, fax, street, vat_id, country_id, region,
+                    city, postcode</em>, or the code of a field added by another module.]]></comment>
+                    <depends><field id="enabled">1</field></depends>
+                </field>
+
+                <field id="address_book_right" translate="label comment" type="textarea" sortOrder="50"
+                       canRestore="1" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Address book form: right column</label>
+                    <comment><![CDATA[Same codes as the left column. Fields listed in neither column
+                    are added at the end of the right column, in Magento’s order.]]></comment>
+                    <depends><field id="enabled">1</field></depends>
+                </field>
             </group>
         </section>
     </system>

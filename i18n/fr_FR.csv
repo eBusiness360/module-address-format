@@ -18,3 +18,15 @@
                     le balisage est figé dans Magento et n’obéit pas à l’ordre des champs ci-dessus.
                     Le cœur rend <em>ville, région code_postal</em>, la convention nord-américaine.
                     La majeure partie de l’Europe écrit <em>code_postal ville</em>."
+"Address book form: left column","Carnet d’adresses, formulaire : colonne de gauche"
+"Address book form: right column","Carnet d’adresses, formulaire : colonne de droite"
+"Customer account, <em>Edit Address</em> form. One field code per
+                    line, in display order. Codes: <em>firstname</em> or <em>lastname</em> (the whole
+                    name block), <em>company, telephone, fax, street, vat_id, country_id, region,
+                    city, postcode</em>, or the code of a field added by another module.","Espace client, formulaire <em>Modifier l’adresse</em>. Un code de champ par
+                    ligne, dans l’ordre d’affichage. Codes : <em>firstname</em> ou <em>lastname</em> (tout le
+                    bloc du nom), <em>company, telephone, fax, street, vat_id, country_id, region,
+                    city, postcode</em>, ou le code d’un champ ajouté par un autre module."
+"Same codes as the left column. Fields listed in neither column
+                    are added at the end of the right column, in Magento’s order.","Mêmes codes que pour la colonne de gauche. Les champs cités dans aucune
+                    des deux colonnes s’ajoutent en fin de colonne de droite, dans l’ordre de Magento."

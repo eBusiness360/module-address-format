@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * @author    eBusiness360 – Maxime LESGUILLIER aka Maxcode
+ * @copyright Copyright © 2026 eBusiness360 – Maxime LESGUILLIER aka Maxcode. Tous droits réservés.
+ * @license   Licence propriétaire — voir le fichier LICENSE
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <!--
+            Formulaire « Modifier l'adresse » en deux colonnes ordonnees par les reglages.
+            Le gabarit n'est remplace que si le module est active pour la vue magasin :
+            desactive, le formulaire du coeur reste en place, a l'identique.
+
+            Point d'extension : un module ajoute un champ en declarant ici un bloc enfant
+            de customer_address_edit avec les arguments address_field_code et after_field
+            (voir README, « Ajouter un champ depuis un autre module »).
+        -->
+        <referenceBlock name="customer_address_edit">
+            <action method="setTemplate" ifconfig="maxcode_addressformat/general/enabled">
+                <argument name="template" xsi:type="string">Maxcode_AddressFormat::address/edit.phtml</argument>
+            </action>
+            <arguments>
+                <argument name="address_book_layout" xsi:type="object">Maxcode\AddressFormat\ViewModel\AddressBookLayout</argument>
+            </arguments>
+        </referenceBlock>
+    </body>
+</page>
