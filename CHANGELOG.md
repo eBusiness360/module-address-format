@@ -3,6 +3,14 @@
 Toutes les évolutions notables du module sont consignées ici.
 Format [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions [SemVer](https://semver.org/lang/fr/).
 
+## [1.1.1] - 2026-12-09 — Onglet Maxcode
+
+### Modifié
+- La configuration passe de l'onglet « Général » à l'onglet **« Maxcode by eBusiness360.fr »**
+  (Magasins › Configuration), comme les autres modules Maxcode. L'onglet est déclaré par le module
+  lui-même : il s'affiche même sans `maxcode/module-core`. Chemins de configuration et droits ACL
+  inchangés : aucun réglage à refaire.
+
 ## [1.1.0] - 2026-12-09 — Carnet d'adresses
 
 ### Ajouté

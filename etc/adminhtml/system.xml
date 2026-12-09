@@ -9,10 +9,14 @@
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
     <system>
+        <tab id="maxcode" translate="label" sortOrder="400" class="maxcode-tab">
+            <label>Maxcode by eBusiness360.fr</label>
+        </tab>
         <section id="maxcode_addressformat" translate="label" type="text" sortOrder="320"
                  showInDefault="1" showInWebsite="1" showInStore="1">
             <label>Address Format</label>
-            <tab>general</tab>
+            <class>separator-top</class>
+            <tab>maxcode</tab>
             <resource>Maxcode_AddressFormat::config</resource>
 
             <group id="general" translate="label" type="text" sortOrder="10"
