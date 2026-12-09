@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * @author    eBusiness360 – Maxime LESGUILLIER aka Maxcode
+ * @copyright Copyright © 2026 eBusiness360 – Maxime LESGUILLIER aka Maxcode. Tous droits réservés.
+ * @license   Licence propriétaire — voir le fichier LICENSE
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <maxcode_addressformat>
+            <general>
+                <enabled>1</enabled>
+                <!--
+                    Ordre europeen continental : rue, puis code postal, puis ville, puis
+                    region. Le coeur de Magento place la ville avant le code postal et
+                    la region avant lui, ce qui est la convention nord-americaine.
+                -->
+                <field_order>company
+street
+postcode
+city
+region_id
+country_id
+telephone</field_order>
+                <postcode_before_city>1</postcode_before_city>
+            </general>
+        </maxcode_addressformat>
+    </default>
+</config>

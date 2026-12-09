@@ -1,0 +1,20 @@
+"Address Format","Format des adresses"
+"Field order","Ordre des champs"
+"Postcode before city in address summaries","Code postal avant la ville dans les récapitulatifs d’adresse"
+"One field code per line, in display order. Fields not listed
+                    keep their original position. Common codes: <em>company, street, postcode, city,
+                    region_id, country_id, telephone, fax, vat_id</em>.<br/>
+                    Applies to the shipping form and to the billing form of every payment method.","Un code de champ par ligne, dans l’ordre d’affichage voulu. Les champs non
+                    listés conservent leur position d’origine. Codes courants : <em>company, street,
+                    postcode, city, region_id, country_id, telephone, fax, vat_id</em>.<br/>
+                    S’applique au formulaire de livraison et à celui de facturation de chaque moyen de paiement."
+"Reorders the checkout address fields and renders address
+                    summaries in the local convention.","Réordonne les champs d’adresse du tunnel de commande et affiche les
+                    adresses selon la convention locale."
+"Affects the <strong>read-only address blocks</strong> of the
+                    checkout, whose markup is hard-coded in Magento and is not governed by the field
+                    order above. Core renders <em>city, region postcode</em>, the North American
+                    convention. Most of Europe writes <em>postcode city</em>.","Concerne les <strong>blocs d’adresse en lecture seule</strong> du tunnel, dont
+                    le balisage est figé dans Magento et n’obéit pas à l’ordre des champs ci-dessus.
+                    Le cœur rend <em>ville, région code_postal</em>, la convention nord-américaine.
+                    La majeure partie de l’Europe écrit <em>code_postal ville</em>."

@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * @author    eBusiness360 – Maxime LESGUILLIER aka Maxcode
+ * @copyright Copyright © 2026 eBusiness360 – Maxime LESGUILLIER aka Maxcode. Tous droits réservés.
+ * @license   Licence propriétaire — voir le fichier LICENSE
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\Checkout\Block\Checkout\LayoutProcessor">
+        <plugin name="maxcode_addressformat_field_order"
+                type="Maxcode\AddressFormat\Plugin\Checkout\LayoutProcessorPlugin"
+                sortOrder="100"/>
+    </type>
+
+    <!-- Expose le reglage a window.checkoutConfig, que lisent les mixins. -->
+    <type name="Magento\Checkout\Model\CompositeConfigProvider">
+        <arguments>
+            <argument name="configProviders" xsi:type="array">
+                <item name="maxcode_addressformat_config_provider" xsi:type="object">
+                    Maxcode\AddressFormat\Model\ConfigProvider
+                </item>
+            </argument>
+        </arguments>
+    </type>
+</config>

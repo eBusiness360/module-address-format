@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * @author    eBusiness360 – Maxime LESGUILLIER aka Maxcode
+ * @copyright Copyright © 2026 eBusiness360 – Maxime LESGUILLIER aka Maxcode. Tous droits réservés.
+ * @license   Licence propriétaire — voir le fichier LICENSE
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="maxcode_addressformat" translate="label" type="text" sortOrder="320"
+                 showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Address Format</label>
+            <tab>general</tab>
+            <resource>Maxcode_AddressFormat::config</resource>
+
+            <group id="general" translate="label" type="text" sortOrder="10"
+                   showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>General</label>
+
+                <field id="enabled" translate="label comment" type="select" sortOrder="10"
+                       canRestore="1" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Enable</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment><![CDATA[Reorders the checkout address fields and renders address
+                    summaries in the local convention.]]></comment>
+                </field>
+
+                <field id="field_order" translate="label comment" type="textarea" sortOrder="20"
+                       canRestore="1" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Field order</label>
+                    <comment><![CDATA[One field code per line, in display order. Fields not listed
+                    keep their original position. Common codes: <em>company, street, postcode, city,
+                    region_id, country_id, telephone, fax, vat_id</em>.<br/>
+                    Applies to the shipping form and to the billing form of every payment method.]]></comment>
+                    <depends><field id="enabled">1</field></depends>
+                </field>
+
+                <field id="postcode_before_city" translate="label comment" type="select" sortOrder="30"
+                       canRestore="1" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Postcode before city in address summaries</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment><![CDATA[Affects the <strong>read-only address blocks</strong> of the
+                    checkout, whose markup is hard-coded in Magento and is not governed by the field
+                    order above. Core renders <em>city, region postcode</em>, the North American
+                    convention. Most of Europe writes <em>postcode city</em>.]]></comment>
+                    <depends><field id="enabled">1</field></depends>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>
