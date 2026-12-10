@@ -3,6 +3,15 @@
 Toutes les évolutions notables du module sont consignées ici.
 Format [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions [SemVer](https://semver.org/lang/fr/).
 
+## [1.2.1] - 2026-12-10 — Validation du formulaire sous Breeze
+
+### Corrigé
+- Thèmes Breeze : le formulaire « Ajouter / Modifier l'adresse » partait sans aucune validation côté
+  navigateur (le composant `addressValidation` de Breeze, contrairement à celui de Luma, ne lance pas la
+  validation). Les champs vides n'étaient refusés que par le serveur, en bloc. Le gabarit ajoute la
+  validation au formulaire quand Breeze est actif (handle `breeze_default`) : erreurs sous chaque champ,
+  sans envoi. Luma inchangé.
+
 ## [1.2.0] - 2026-12-10 — Désactivé à l'installation
 
 ### Modifié
