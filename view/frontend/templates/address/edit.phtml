@@ -296,9 +296,17 @@ $renderEntries = function (array $entries) use (
         </div>
     </div>
 </form>
+<?php
+// Breeze : son composant addressValidation, contrairement a celui de Luma, ne lance pas la
+// validation du formulaire. Sans elle, le formulaire part incomplet et seul le serveur repond.
+$isBreeze = in_array('breeze_default', $block->getLayout()->getUpdate()->getHandles(), true);
+?>
 <script type="text/x-magento-init">
     {
         "#form-validate": {
+<?php if ($isBreeze): ?>
+            "validation": {},
+<?php endif; ?>
             "addressValidation": {
                 "postCodes": <?= /* @noEscape */ $block->getPostCodeConfig()->getSerializedPostCodes() ?>
             }
