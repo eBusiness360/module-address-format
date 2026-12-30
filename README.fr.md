@@ -22,7 +22,7 @@ figé dans son gabarit, et n'affiche aucun champ d'adresse ajouté par un autre 
 ## Installation
 
 ```bash
-composer require maxcode/module-address-format
+composer require "maxcode/module-address-format:*"
 bin/magento module:enable Maxcode_AddressFormat
 bin/magento setup:upgrade
 bin/magento setup:di:compile

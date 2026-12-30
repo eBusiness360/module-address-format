@@ -22,7 +22,7 @@ another module.
 ## Installation
 
 ```bash
-composer require maxcode/module-address-format
+composer require "maxcode/module-address-format:*"
 bin/magento module:enable Maxcode_AddressFormat
 bin/magento setup:upgrade
 bin/magento setup:di:compile
