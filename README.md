@@ -22,12 +22,18 @@ another module.
 ## Installation
 
 ```bash
+bin/magento maintenance:enable
 composer require "maxcode/module-address-format:*"
-bin/magento module:enable Maxcode_AddressFormat
 bin/magento setup:upgrade
 bin/magento setup:di:compile
+bin/magento setup:static-content:deploy fr_FR en_US
 bin/magento cache:flush
+bin/magento maintenance:disable
 ```
+
+- **Update**: the same commands, with `composer update "maxcode/*"` instead of the `composer require` line.
+- Replace `fr_FR en_US` with the languages of your store and its admin.
+- Developer mode: skip `setup:di:compile` and `setup:static-content:deploy`.
 
 In production mode, also run `bin/magento setup:static-content:deploy`.
 

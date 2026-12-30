@@ -22,12 +22,18 @@ figé dans son gabarit, et n'affiche aucun champ d'adresse ajouté par un autre 
 ## Installation
 
 ```bash
+bin/magento maintenance:enable
 composer require "maxcode/module-address-format:*"
-bin/magento module:enable Maxcode_AddressFormat
 bin/magento setup:upgrade
 bin/magento setup:di:compile
+bin/magento setup:static-content:deploy fr_FR en_US
 bin/magento cache:flush
+bin/magento maintenance:disable
 ```
+
+- **Mise à jour** : les mêmes commandes, avec `composer update "maxcode/*"` à la place de la ligne `composer require`.
+- Remplacez `fr_FR en_US` par les langues de votre boutique et de son administration.
+- Mode développeur : sautez `setup:di:compile` et `setup:static-content:deploy`.
 
 En mode production, lancez aussi `bin/magento setup:static-content:deploy`.
 
